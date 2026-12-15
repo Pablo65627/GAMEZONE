@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAMEZONE | Contacto</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🎮 GAMEZONE</h1>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="noticias.html">Noticias</a>
+        <a href="juegos.html">Videojuegos</a>
+        <a href="galeria.html">Galería</a>
+        <a href="contacto.html" class="activo">Contacto</a>
+    </nav>
+</header>
+
+<main class="contenedor">
+
+    <h2 class="titulo">📩 CONTACTA CON NOSOTROS</h2>
+
+    <p class="introduccion">
+        ¿Te gustan los videojuegos tanto como a nosotros?
+        Envíanos tus dudas, sugerencias o recomendaciones.
+    </p>
+
+    <section class="formulario">
+
+        <form action="#" method="post">
+
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre"
+                   placeholder="Escribe tu nombre" required>
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email"
+                   placeholder="ejemplo@gmail.com" required>
+
+            <label for="asunto">Asunto:</label>
+            <select id="asunto" name="asunto" required>
+                <option value="">Selecciona una opción</option>
+                <option value="consulta">Consulta</option>
+                <option value="sugerencia">Sugerencia</option>
+                <option value="colaboracion">Colaboración</option>
+            </select>
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje"
+                      rows="6" placeholder="Escribe tu mensaje..."
+                      required></textarea>
+
+            <button type="submit" class="boton">ENVIAR MENSAJE</button>
+
+        </form>
+
+        <p class="aviso">
+            Formulario de demostración. El envío requiere configurar
+            un servicio de recepción de formularios.
+        </p>
+
+    </section>
+
+    <section class="redes">
+        <h3>SÍGUENOS EN INTERNET</h3>
+        <p>Comparte tu pasión por los videojuegos con GAMEZONE.</p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 GAMEZONE | Tu universo gaming</p>
+</footer>
+
+</body>
+</html>
